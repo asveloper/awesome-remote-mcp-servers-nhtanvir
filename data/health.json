@@ -1,6 +1,13 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "entries": {
+    "ai-k-stock-data": {
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "state": "ok"
+    },
     "airtable": {
       "state": "auth-required"
     },
@@ -80,6 +87,9 @@
         "2026-07-28"
       ],
       "state": "ok"
+    },
+    "corpusiq": {
+      "state": "auth-required"
     },
     "datadog": {
       "state": "auth-required"
@@ -224,6 +234,9 @@
       "state": "auth-required"
     },
     "paypal": {
+      "state": "auth-required"
+    },
+    "peeve": {
       "state": "auth-required"
     },
     "planetscale": {

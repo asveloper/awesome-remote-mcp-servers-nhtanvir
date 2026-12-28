@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-23",
+  "checked": "2026-12-28",
   "count": 79,
   "servers": [
     {
@@ -14,9 +14,11 @@
       "blurb": "Reads settled KOSPI, KOSDAQ and KONEX daily prices, DART filing receipt times, post-filing price paths and earnings.",
       "official": true,
       "maintainer": false,
-      "era": null,
-      "protocol": [],
-      "health": "unchecked"
+      "era": "legacy",
+      "protocol": [
+        "2025-06-18"
+      ],
+      "health": "ok"
     },
     {
       "slug": "airtable",
@@ -362,7 +364,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "datadog",
@@ -945,7 +947,7 @@
       "maintainer": false,
       "era": null,
       "protocol": [],
-      "health": "unchecked"
+      "health": "auth-required"
     },
     {
       "slug": "planetscale",

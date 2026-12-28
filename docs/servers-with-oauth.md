@@ -22,7 +22,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [ClickUp](https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server) | Tasks, documents, comments and time entries in ClickUp. | `https://mcp.clickup.com/mcp` | not visible without a login | auth-required |
 | [Cloudflare API](https://github.com/cloudflare/mcp) | Workers, DNS and the rest of the Cloudflare API. | `https://mcp.cloudflare.com/mcp` | not visible without a login | auth-required |
 | [Consensus](https://docs.consensus.app/consensus-mcp) | Searches peer-reviewed papers and other scholarly articles. | `https://mcp.consensus.app/mcp` | not visible without a login | auth-required |
-| [CorpusIQ](https://www.corpusiq.io/mcp) | Queries 30+ connected business systems and returns source-cited answers. | `https://mcp2.corpusiq.io/mcp` | not visible without a login | unchecked |
+| [CorpusIQ](https://www.corpusiq.io/mcp) | Queries 30+ connected business systems and returns source-cited answers. | `https://mcp2.corpusiq.io/mcp` | not visible without a login | auth-required |
 | [Datadog](https://docs.datadoghq.com/mcp_server/setup/) | Logs, metrics, traces, monitors and incidents in Datadog. | `https://mcp.datadoghq.com/v1/mcp` | not visible without a login | auth-required |
 | [Dropbox](https://help.dropbox.com/integrations/connect-dropbox-mcp-server) | Searches, reads and shares files and Paper documents in Dropbox. | `https://mcp.dropbox.com/mcp` | not visible without a login | auth-required |
 | [Expo](https://docs.expo.dev/mcp/) | Documentation, builds and workflows for Expo and React Native apps. | `https://mcp.expo.dev/mcp` | not visible without a login | auth-required |
@@ -46,7 +46,7 @@ Your client opens a sign-in page and gets a token. Each server here publishes pr
 | [Notion](https://developers.notion.com/guides/mcp/get-started-with-mcp) | Searches, reads and edits pages and databases in a Notion workspace. | `https://mcp.notion.com/mcp` | not visible without a login | auth-required |
 | [PagerDuty](https://docs.pagerduty.com/ai-automation/advance/pagerduty-mcp-server) | Incidents, services and on-call schedules in PagerDuty. | `https://mcp.pagerduty.com/mcp` | not visible without a login | auth-required |
 | [PayPal](https://developer.paypal.com/ai-tools/mcp-server) | Creates and looks up invoices and orders in PayPal. | `https://mcp.paypal.com/mcp` | not visible without a login | auth-required |
-| [Peeve](https://docs.peeve.ai/mcp/overview) | Lets an assistant answer hand-offs, look up customers, work leads, and manage a Peeve workspace. | `https://mcp.peeve.ai/mcp` | not visible without a login | unchecked |
+| [Peeve](https://docs.peeve.ai/mcp/overview) | Lets an assistant answer hand-offs, look up customers, work leads, and manage a Peeve workspace. | `https://mcp.peeve.ai/mcp` | not visible without a login | auth-required |
 | [PlanetScale](https://planetscale.com/docs/mcp-server) | Schemas, queries and Insights for PlanetScale databases. | `https://mcp.pscale.dev/mcp/planetscale` | not visible without a login | auth-required |
 | [PostHog](https://posthog.com/docs/model-context-protocol) | Insights, feature flags, experiments and errors in PostHog. | `https://mcp.posthog.com/mcp` | not visible without a login | auth-required |
 | [Postman](https://github.com/postmanlabs/postman-mcp-server) | Collections, environments and API specifications in Postman, with the small set of tools. | `https://mcp.postman.com/minimal` | not visible without a login | auth-required |
